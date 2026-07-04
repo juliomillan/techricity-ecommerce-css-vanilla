@@ -1,0 +1,143 @@
+
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    font-size: 15px;
+    background-color: rgb(222, 239, 255);
+}
+
+.site-header {
+    display: flex;
+    background-color: #000000;
+    justify-content: space-between;
+    padding: 15px 40px;
+    align-items: center;
+}
+
+.logo {
+    color: aliceblue;
+}
+
+.cart {
+    color: white;
+}
+
+aside {
+    display: flex;
+    flex-direction: column;
+    padding: 20px 30px;
+    align-items: flex-start;
+    border-color: aqua;
+    border-width: 2px;
+    margin: 10px;
+    border-radius: 12px;
+    background-color: aliceblue;
+}
+
+.form-categories {
+    display: flex;
+    flex-direction: column;
+}
+
+.filter-products-title {
+    margin-top: 10px;
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+    font-weight:bold;
+    color: #333333; 
+}
+
+.price-range {
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.price-title {
+    margin-top: 10px;
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+    font-weight:bold;
+    color: #333333; 
+}
+
+.range-slider {
+}
+
+.cards-container{
+    display: flex;
+    flex-direction: column;
+    margin: 10px;
+    padding: 20px;
+    background-color: aliceblue;
+    align-items: stretch;
+}
+
+.card {
+    margin: 20px;
+    border: 1px solid #a3c8ff;
+    padding: 20px;
+    border-radius: 10px;
+
+}
+
+.product-image img{
+
+    border-radius: 10px;
+    height: 200px;
+    width: 100%;
+    object-fit: cover;
+    object-position:center;
+
+}
+
+.product-info {
+    margin: 15px 0px;
+}
+
+.product-info a{
+    font-weight: bold;
+}
+
+.product-info p{
+    font-size: 1.2rem;
+    font-style: normal;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.product-info span {
+    background-color: #c0ffdc;
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid green;
+}
+
+.add-to-cart {
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    background-color: #e2e4ff;
+    border: 1px solid blue;
+    border-radius: 5px;
+    padding: 6px 14px;
+    cursor: pointer;
+    width: fit-content;
+    margin-left: auto;
+}
+
+@media (min-width: 768px) {
+
+.layout-container{
+    display: grid;
+    grid-template-columns: 1fr 4fr;
+}
+
+.cards-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    background-color: aliceblue;
+}
+
+}
